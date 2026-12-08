@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F3EEE9"/>
+  <ellipse cx="200" cy="346" rx="108" ry="12" fill="#E3DAD0"/>
+  <!-- Silk-Modal Draped Scarf / Shawl -->
+  <path d="M126 96C150 74 250 74 274 96C296 116 286 164 260 184L290 318C270 326 244 322 224 310L202 214L178 326C156 334 128 332 108 320L138 182C112 162 104 116 126 96Z" fill="#EAE0D5" stroke="#1E1C1A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Inner Soft Fold -->
+  <path d="M152 108C178 130 222 130 248 108" stroke="#7A3E48" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M148 168C182 192 226 188 256 164" stroke="#1E1C1A" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <!-- Botanical Border Trim -->
+  <path d="M116 306L176 312M226 298L284 304" stroke="#7A3E48" stroke-width="4" stroke-linecap="round"/>
+  <path d="M114 320V336M130 323V339M146 325V341M162 325V341M236 312V328M252 316V332M268 318V334M284 318V334" stroke="#1E1C1A" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

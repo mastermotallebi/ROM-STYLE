@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F3EEE9"/>
+  <ellipse cx="200" cy="356" rx="108" ry="11" fill="#E3DAD0"/>
+  <!-- Hoodie Top -->
+  <path d="M164 62C176 48 224 48 236 62L250 86L294 114L278 188L252 180L246 138V216H154V138L148 180L122 188L106 114L150 86L164 62Z" fill="#D9D0C7" stroke="#1E1C1A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Hood & Drawstrings -->
+  <path d="M168 86C184 102 216 102 232 86" stroke="#1E1C1A" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M190 96V128M210 96V128" stroke="#7A3E48" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Kangaroo Pocket -->
+  <path d="M166 170H234L240 202H160L166 170Z" fill="#C9BEB3" stroke="#1E1C1A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Matching Lounge Pants -->
+  <path d="M158 226H242L254 342H214L200 264L186 342H146L158 226Z" fill="#D9D0C7" stroke="#1E1C1A" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M160 236H240" stroke="#7A3E48" stroke-width="3" stroke-linecap="round"/>
+</svg>

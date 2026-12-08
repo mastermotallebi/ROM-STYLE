@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F3EEE9"/>
+  <ellipse cx="200" cy="354" rx="98" ry="12" fill="#E3DAD0"/>
+  <!-- Belted Midi Dress -->
+  <path d="M162 66L178 92H222L238 66L268 84L292 148L266 158L250 116L242 174L284 338C242 348 158 348 116 338L158 174L150 116L134 158L108 148L132 84L162 66Z" fill="#7A3E48" stroke="#1E1C1A" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- V-Neckline & Bodice -->
+  <path d="M178 92L200 132L222 92" stroke="#1E1C1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Waist Belt -->
+  <rect x="155" y="166" width="90" height="14" rx="4" fill="#1E1C1A"/>
+  <rect x="193" y="164" width="14" height="18" rx="3" fill="#E2C799"/>
+  <!-- Skirt Soft Drape Lines -->
+  <path d="M176 184L154 334M200 184V342M224 184L246 334" stroke="#5A2831" stroke-width="2" stroke-linecap="round"/>
+</svg>

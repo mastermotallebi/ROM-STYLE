@@ -1,0 +1,8 @@
+{
+  "name": "روم استایل",
+  "description": "پیش‌نمایش فروشگاه اینترنتی روم استایل—فروش آنلاین انواع پوشاک زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

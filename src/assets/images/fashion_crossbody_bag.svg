@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F3EEE9"/>
+  <ellipse cx="200" cy="342" rx="102" ry="12" fill="#E3DAD0"/>
+  <!-- Strap -->
+  <path d="M132 178C132 92 268 92 268 178" stroke="#1E1C1A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M132 178C132 92 268 92 268 178" stroke="#4A3830" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bag Body -->
+  <rect x="94" y="168" width="212" height="154" rx="24" fill="#3A2D28" stroke="#1E1C1A" stroke-width="2.5"/>
+  <!-- Flap -->
+  <path d="M94 192C94 178.745 104.745 168 118 168H282C295.255 168 306 178.745 306 192V232C306 250 292 262 274 262H126C108 262 94 250 94 232V192Z" fill="#524039" stroke="#1E1C1A" stroke-width="2.5"/>
+  <!-- Clasp Hardware -->
+  <rect x="184" y="246" width="32" height="28" rx="8" fill="#E2C799" stroke="#1E1C1A" stroke-width="2"/>
+  <circle cx="200" cy="260" r="4" fill="#1E1C1A"/>
+  <!-- Stitching -->
+  <rect x="106" y="178" width="188" height="72" rx="14" stroke="#D6C7B8" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.5"/>
+</svg>
